@@ -1,0 +1,47 @@
+<!-- <p>First-Component works!</p> -->
+
+<h1 style="color: blue; text-align: center;">Data Binding</h1>
+
+<h2 [style.color] = "'green'" 
+    [style.text-align] = "'left'">String Interpolation:</h2>
+<h4><input type="text" placeholder="{{UserName}}" name="UserName"></h4>
+<h4 style="display: inline;"> 
+    Data from the component: [ <h3 style="display: inline;"> {{UserName}}</h3> ]
+</h4>
+
+<h2 [style.color] = "'green'" 
+    [style.text-align] = "'left'">Property Binding :</h2>
+<hr>
+<div class="PropertyBindingClass">
+    <p id="leftC"> this is property : < img [src]="myimage" alt="" ></p>
+    <img [src]="myimage" alt="" width="100">
+    <p id="rightC"></p>
+</div>
+<hr>
+
+<h2 [style.color] = "'green'" 
+    [style.text-align] = "'left'">Event Binding :</h2>
+<div class="EventBindingClass">
+    <input type="button" value="Boost Power" (click)="increasePower()">
+    <h2 id="middle">Power : {{Power}}</h2>
+    <p></p>    
+</div>
+
+
+
+<hr>
+
+<h2 [style.color] = "'green'" 
+    [style.text-align] = "'left'">Two-Way data Binding :</h2>
+<div>
+    <!-- one way for two way databinding using direct assignment variable -->
+    <!-- <input type="text" [(ngModel)]="supermanName" name="supermanName" > -->
+     <!-- another way is through event binding -->
+    <input type="text" [value]="supermanName" name="supermanName" (input)=" supermanName=$event.target.value"  >
+    <h2>Superman Name : {{supermanName}}</h2>
+</div>
+
+<hr>
+<br>
+<br>
+<hr>

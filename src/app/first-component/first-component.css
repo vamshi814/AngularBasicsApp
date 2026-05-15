@@ -1,0 +1,24 @@
+
+.PropertyBindingClass{
+    color: red;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+
+}
+
+#rightC{
+    display: grid;
+    grid-template-rows: 6fr 1fr;
+    grid-row-end: auto;
+}
+
+.EventBindingClass{ 
+    color: rgb(255, 0, 0);
+    display: grid;
+    grid-template-columns: 1fr 5fr 2fr;
+    
+}
+#middle{
+    text-align: center;   
+}
